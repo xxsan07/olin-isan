@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Memories</title>
+    <link rel="stylesheet" href="login.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="loading-screen">
+
+    <h1>❤️ Welcome Olin & Isan ❤️</h1>
+
+    <p>Loading Memories...</p>
+
+    <div class="loading-bar">
+
+        <div class="loading-progress"></div>
+
+    </div>
+
+</div>
+
+    <video autoplay muted loop playsinline class="bg-video">
+        <source src="images\olin isan.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay">
+
+        <div class="login-box">
+
+            <h1>❤️ Our Memories</h1>
+            <p>A place where our memories live forever.</p>
+
+           <form id="loginForm">
+
+            <input
+type="email"
+id="email"
+placeholder="Masukkan Email"
+required>
+
+    <input
+        type="password"
+        id="password"
+        placeholder="Password"
+        required
+    >
+
+    <button type="submit">Enter</button>
+
+    <button type="button" id="guestBtn" class="guest-btn">
+
+👀 Masuk sebagai Pengunjung
+
+</button>
+
+</form>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="login.js"></script>
+
+</body>

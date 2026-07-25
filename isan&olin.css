@@ -1,0 +1,638 @@
+/* =======================================
+   OUR MEMORIES ❤️
+   Part 1
+======================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    overflow-x:hidden;
+
+    background:linear-gradient(-45deg,
+    #ff758c,
+    #ff7eb3,
+    #8e44ad,
+    #5b2c6f);
+
+    background-size:400% 400%;
+
+    animation:gradientBG 15s ease infinite;
+
+    min-height:100vh;
+
+}
+
+@keyframes gradientBG{
+
+    0%{
+
+        background-position:0% 50%;
+
+    }
+
+    50%{
+
+        background-position:100% 50%;
+
+    }
+
+    100%{
+
+        background-position:0% 50%;
+
+    }
+
+}
+
+/* ================= HEADER ================= */
+
+header{
+
+    width:90%;
+
+    max-width:900px;
+
+    margin:40px auto;
+
+    padding:35px;
+
+    text-align:center;
+
+    color:white;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    border-radius:30px;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+
+}
+
+header h1{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+
+}
+
+header p{
+
+    margin-top:12px;
+
+    font-size:18px;
+
+    opacity:.9;
+
+}
+
+/* ================= UPLOAD ================= */
+
+.upload-container{
+
+    width:500px;
+
+    max-width:92%;
+
+    margin:40px auto;
+
+    padding:30px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    border-radius:30px;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+
+}
+
+.upload-container h2{
+
+    text-align:center;
+
+    color:white;
+
+    margin-bottom:25px;
+
+}
+
+.upload-container input{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:18px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:15px;
+
+    font-size:16px;
+
+    background:white;
+
+}
+
+.upload-container input::placeholder{
+
+    color:#888;
+
+}
+
+#uploadBtn{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:15px;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    color:white;
+
+    cursor:pointer;
+
+    background:linear-gradient(90deg,#ff4d6d,#ff1744);
+
+    transition:.3s;
+
+}
+
+#uploadBtn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 25px rgba(255,0,80,.4);
+
+}
+
+/* ================= TITLE ================= */
+
+.gallery-title{
+
+    text-align:center;
+
+    color:white;
+
+    margin-top:60px;
+
+    margin-bottom:35px;
+
+    font-size:34px;
+
+    font-weight:700;
+
+}
+
+/* ================= GALLERY ================= */
+
+#gallery{
+
+    width:min(95%,1400px);
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:30px;
+
+    padding-bottom:60px;
+
+}
+
+/* =======================================
+   OUR MEMORIES ❤️
+   PART 2
+======================================= */
+
+/* CARD */
+
+.card{
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.25);
+
+    transition:.35s;
+
+    animation:cardFade .6s ease;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px) scale(1.02);
+
+    box-shadow:0 30px 55px rgba(0,0,0,.35);
+
+}
+
+/* IMAGE & VIDEO */
+
+.card img,
+.card video{
+
+    width:100%;
+
+    height:320px;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:.35s;
+
+}
+
+.card:hover img,
+.card:hover video{
+
+    transform:scale(1.05);
+
+}
+
+/* BODY */
+
+.card-body{
+
+    padding:20px;
+
+    color:white;
+
+}
+
+.card-body p{
+
+    margin-top:18px;
+
+    margin-bottom:15px;
+
+    font-size:16px;
+
+    line-height:1.6;
+
+    word-break:break-word;
+
+}
+
+/* DATE */
+
+.date{
+
+    font-size:13px;
+
+    opacity:.8;
+
+    margin-top:10px;
+
+}
+
+/* TOP ACTION */
+
+.top-action{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+/* LIKE */
+
+.like-btn{
+
+    background:linear-gradient(90deg,#ff4d6d,#ff1744);
+
+    color:white;
+
+    border:none;
+
+    padding:10px 18px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.like-btn:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:0 10px 20px rgba(255,0,90,.4);
+
+}
+
+/* DELETE */
+
+.delete-btn{
+
+    background:#ff3b30;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 18px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.delete-btn:hover{
+
+    transform:scale(1.08);
+
+    background:#d70015;
+
+}
+
+/* SCROLL */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#ffffff20;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#ffffff80;
+
+    border-radius:50px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:white;
+
+}
+
+/* FADE */
+
+@keyframes cardFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* RESPONSIVE */
+
+
+/* ================= COMMENTS ================= */
+
+.comments{
+
+    margin-top:20px;
+
+    max-height:180px;
+
+    overflow-y:auto;
+
+}
+
+.comment-item{
+
+    background:rgba(255,255,255,.12);
+
+    padding:10px;
+
+    border-radius:12px;
+
+    margin-bottom:10px;
+
+}
+
+.comment-item b{
+
+    color:#ffd6e7;
+
+}
+
+.comment-item p{
+
+    margin:5px 0;
+
+    font-size:14px;
+
+}
+
+.comment-item small{
+
+    color:#ddd;
+
+    font-size:11px;
+
+}
+
+.comment-box{
+
+    display:flex;
+
+    gap:10px;
+
+    margin-top:15px;
+
+}
+
+.comment-box input{
+
+    flex:1;
+
+    padding:10px;
+
+    border:none;
+
+    border-radius:12px;
+
+}
+
+.comment-btn{
+
+    border:none;
+
+    background:#ff4d6d;
+
+    color:white;
+
+    padding:10px 18px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+}
+
+.comment-btn:hover{
+
+    background:#ff1744;
+
+}
+
+/* ==========================================
+   RESPONSIVE MOBILE
+========================================== */
+
+@media screen and (max-width:768px){
+
+header{
+
+    width:95%;
+
+    padding:20px;
+
+}
+
+header h1{
+
+    font-size:28px;
+
+}
+
+header p{
+
+    font-size:15px;
+
+}
+
+.gallery-title{
+
+    font-size:24px;
+
+}
+
+.upload-container{
+
+    width:95%;
+
+    padding:20px;
+
+}
+
+#gallery{
+
+    width:95%;
+
+    grid-template-columns:1fr;
+
+    gap:20px;
+
+}
+
+.card{
+
+    border-radius:20px;
+
+}
+
+.card img,
+.card video{
+
+    height:220px;
+
+}
+
+.top-action{
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+.like-btn,
+.delete-btn{
+
+    width:100%;
+
+}
+
+.comment-box{
+
+    flex-direction:column;
+
+}
+
+.comment-box input{
+
+    width:100%;
+
+}
+
+.comment-btn{
+
+    width:100%;
+
+}
+
+}
